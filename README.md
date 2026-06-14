@@ -36,7 +36,7 @@ Note: This bot runs locally and is not hosted on a 24/7 server.
 ## Setup and Installation
 
 1. Clone the repository:
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
+https://github.com/ShodmonboyevShoxrux/Shaxsiy-moliya-yordamchi-bot
    cd YOUR_REPOSITORY_NAME
 
 2. Create a virtual environment and activate it:
