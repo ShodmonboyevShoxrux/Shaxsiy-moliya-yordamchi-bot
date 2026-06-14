@@ -1,0 +1,819 @@
+nutq, niyat, kategoriya, teglar
+Buyurtmani bekor qilish,cancel_order,ORDER,B haqida savolim bor
+Men qilgan buyurtmani bekor qilishga yordam bering, buyurtmani bekor qilish, BUYURTMA, B
+Men qilgan buyurtmani qanday bekor qilishni bilmayman,cancel_order,ORDER,BE
+Oxirgi buyurtmani qayerda bekor qila olaman?,orderni bekor qilish,ORDER,BI
+Men oxirgi buyurtmamni xohlamayman,cancel_order,ORDER,B
+Buyurtmani qayerda bekor qilishim mumkin?,orderni bekor qilish,BUYURTMA,BIP
+Men qilgan buyurtmani bekor qilishim kerak,cancel_order,ORDER,B
+Buyurtmalarni bekor qilish haqida ma'lumotni qanday olishim mumkin?,orderni bekor qilish,ORDER,BIMP
+Men buyurtmalarni bekor qilish, bekor qilish_order, ORDER,BM haqida ma'lumot olmoqchiman
+buyurtmani bekor qilishda yordam, buyurtmani bekor qilish, BUYURTMA, B
+Oxirgi buyurtmani bekor qilish mumkinmi?,cancel_order,ORDER,BI
+Buyurtmani bekor qilish haqida ma'lumot bera olasizmi?,orderni bekor qilish,ORDER,BIMP
+Menga oxirgi buyurtmani bekor qilish bo'yicha yordam kerak, cancel_order, ORDER,B
+Oxirgi buyurtmani qanday bekor qilishim mumkin?,order_bekor qilish,ORDER,BI
+Buyurtmani bekor qilish haqida ma'lumotni qanday topsam bo'ladi?,orderni bekor qilish,ORDER,BIP
+Buyurtmani bekor qilish, buyurtmani bekor qilish, BUYURTMA, BMP haqida ko'proq bilmoqchiman
+Oxirgi buyurtmamni bekor qilishda yordam bera olasizmi?,cancel_order,ORDER,BIP
+Men oxirgi buyurtmani bekor qilishda yordam so'rayman, cancel_order, ORDER,B
+Men qilgan buyurtmani bekor qilishda muammoga duch keldim,cancel_order,ORDER,B
+Oxirgi buyurtmani qanday bekor qilishim mumkin?,order_bekor qilish,ORDER,BIP
+buyurtmani bekor qilish, buyurtmani bekor qilish, BUYURTMA, BK
+Men qilgan buyurtmani bekor qilishda yordam so'rayman,cancel_order,ORDER,B
+Oxirgi buyurtmani qanday bekor qilaman?,order_bekor qilish,ORDER,BI
+Buyurtmani bekor qilishga yordam bering, buyurtmani bekor qilish, BUYURTMA, B
+Men qilgan buyurtmani bekor qilishda muammoga duch keldim,cancel_order,ORDER,B
+Buyurtma elementini o'zgartirishim kerak, o'zgartirish_order, ORDER, B
+Buyurtmadan bir nechta narsani olib tashlashga yordam bera olasizmi?,order_o'zgartirish,ORDER,BIM
+Men qilgan buyurtmani o'zgartirishga yordam bera olasizmi?,order_o'zgartirish,BUYURTMA,BIP
+Men buyurtma elementini o'zgartira olmayman, change_order, ORDER, BE
+biror narsa qo'shish bilan bog'liq muammo, o'zgartirish_order, ORDER, B
+Buyurtmani o'zgartirish haqida ma'lumotni qaerdan topsam bo'ladi?,order_o'zgartirish,BURCHAT,BIP
+Qanday qilib ba'zi elementlarni qo'shishni bilmayman, o'zgartirish_order, ORDER, BMP
+Buyurtmani o'zgartirishga yordam bering, buyurtmani_o'zgartirish, BUYURTMA, B
+Menga biror narsani olib tashlashda yordam kerak, o'zgartirish_order, ORDER, B
+Buyurtma, o'zgartirish_order, ORDER, BM dan ba'zi elementlarni olib tashlash
+Men qilgan tartibni o'zgartirishga yordam bera olasizmi?,order_o'zgartirish,ORDER,BI
+Men bir nechta elementlarni olib tashlay olmayapman, o'zgartirish_order, ORDER, BEM
+Men qilgan tartibni o'zgartirish mumkinmi?,o'zgartirish_order,ORDER,BI
+Men order,change_order,ORDER,BM dan ba'zi elementlarni olib tashlamoqchiman
+Buyurtmani o'zgartirish,buyurtmani_o'zgartirish,BUYURTMA,B
+Men oxirgi tartibni o'zgartira olmayman, o'zgartirish_order, ORDER, BE
+ba'zi elementlarni qo'shish mumkinmi?,order_o'zgartirish,ORDER,BIM
+buyurtmani o'zgartirishga yordam bering, buyurtmani_o'zgartirish, BUYURTMA, B
+Buyurtmani o'zgartirishda muammoga duch keldim, o'zgartirish_order, ORDER, B
+Ba'zi elementlarni qo'shishda yordam bera olasizmi?,order_o'zgartirish,ORDER,BIMP
+Buyurtmaning bir nechta elementlarini o'zgartirish uchun menga yordam kerak, o'zgartirish_order, ORDER, BM
+Menda elementni olib tashlashda muammolar bor, o'zgartirish_order, ORDER, BM
+Buyurtmadan ba'zi narsalarni olib tashlashga yordam bera olasizmi?,order_o'zgartirish,ORDER,BIM
+Ba'zi elementlarni olib tashlashda muammolarga duch kelmoqdaman, o'zgartirish_order, ORDER, BM
+Men qilgan buyurtmani o'zgartirishga harakat qilyapman, change_order, ORDER,B
+Men elementni qo'shishim kerak, o'zgartirish_order, ORDER, B
+Menga order,change_order,ORDER,BM ga ba'zi elementlarni qo'shishda yordam kerak
+Menga buyurtma,o'zgartirish_order,ORDER,B dan elementni olib tashlashda yordam kerak
+ba'zi elementlarni olib tashlash mumkinmi?,order_o'zgartirish,ORDER,BIM
+Oxirgi buyurtmani qanday o'zgartirishim mumkin?, buyurtma_o'zgartirish, BUYURTMA, BI
+Menga elementni olib tashlashda yordam kerak, o'zgartirish_order, ORDER, B
+menga bir nechta elementlarni qo'shishga yordam bering, o'zgartirish_order, BUYURTMA, BM
+biror narsa qo'shishda yordam, buyurtmani o'zgartirish, BUYURTMA, B
+Menga element qo'shish uchun yordam kerak, o'zgartirish_order, ORDER, B
+Qanday qilib element qo'shishim mumkin?,order_o'zgartirish,ORDER,BIP
+Buyurtmaning ba'zi elementlarini o'zgartirish mumkinmi?,order_o'zgartirish,ORDER,BIMP
+Buyurtmaning bir nechta elementlarini qanday o'zgartiraman?,order_o'zgartirish,BURCHA,BIM
+Buyurtma, o'zgartirish_order, ORDER, B dan biror narsani olib tashlashda muammoga duch keldim
+Buyurtma,o'zgartirish_order,ORDER,B ga qanday qilib element qo'shishni bilmayman
+Yetkazib berish manzilimni qanday o'zgartirishni bilmayman, change_shipping_address,SHIPPING_ADDRESS,BEP
+Menga yetkazib berish manzilini o'zgartirishda yordam kerak, change_shipping_address,SHIPPING_ADDRESS,B
+Manzilni yangilash haqida menga ma'lumot bera olasizmi?,o'zgartirish_jo'natish_manzili,SHIPPING_ADDRESS,BIL
+Yetkazib berish manzilimni, change_shipping_address,SHIPPING_ADDRESS,BLM ni yangilashda xatoliklarga duch keldim
+yetkazib berish manzilini o'zgartirishda yordam kerak, o'zgartirish_jo'natish_manzil,SHIPPING_ADDRESS,BLQ
+Men yetkazib berish manzilimni, o'zgartirish_jo'natish_manzilimni, SHIPPING_ADDRESS, BELQZ manzillarini qanday tahrirlashni bilmayman.
+Yetkazib berish manzilimni o'zgartirishda muammolarga duch keldim, change_shipping_address,SHIPPING_ADDRESS,BM
+yetkazib berish manzilini o'zgartirishda yordam, jo'natish_manzilini_o'zgartirish,SHIPPING_ADDRESS,B
+Menga yetkazib berish manzili o'zgarishi,change_shipping_address,SHIPPING_ADDRESS,B haqida ma'lumot kerak
+Men yetkazib berish manzilimni o'zgartirmoqchiman, change_shipping_address,SHIPPING_ADDRESS,BP
+Menga yetkazib berish manzilini o'zgartirishda yordam kerak, change_shipping_address,SHIPPING_ADDRESS,B
+Yetkazib berish manzilimni o'zgartirish uchun nima qilishim kerakligini bilmayman,change_shipping_address,SHIPPING_ADDRESS,B
+Yetkazib berish manzilimni, change_shipping_address,SHIPPING_ADDRESS,B ni o'zgartirishda yordam kerak
+Manzilni o'zgartirishda muammoga duch keldim, change_shipping_address,SHIPPING_ADDRESS,BL
+Manzil o'zgardi, uni tahrirlashim mumkinmi, jo'natish_manzilini o'zgartirish, SHIPPING_ADDRESS, BCILQ
+Menga yetkazib berish manzilini o'zgartirishda yordam kerak, change_shipping_address,SHIPPING_ADDRESS,B
+Men yetkazib berish manzilimni o'zgartirish haqida bilmoqchiman, change_shipping_address,SHIPPING_ADDRESS,B
+Yetkazib berish manzilimni o'zgartirishga yordam bera olasizmi?,o'zgartirish_jo'natish_manzili,SHIPPING_ADDRESS,BI
+Yetkazib berish manzilini qanday o'zgartirishni bilmayman, change_shipping_address,SHIPPING_ADDRESS,BE
+Men yetkazib berish manzilini o'zgartirmoqchiman, change_shipping_address,SHIPPING_ADDRESS,BP
+yetkazib berish manzili o'zgarishi haqida ma'lumot,o'zgarish_jo'natish_manzili,SHIPPING_ADDRESS,B
+Men yetkazib berish manzilini o'zgartira olmayman, change_shipping_address,SHIPPING_ADDRESS,BE
+yetkazib berish manzilimni o'zgartirishga yordam bering,o'zgartirish_jo'natish_manzil,SHIPPING_ADDRESS,B
+Menga yetkazib berish manzilimni o'zgartirishda yordam kerak, change_shipping_address,SHIPPING_ADDRESS,B
+Yuk tashish manzilini o'zgartirish haqida menga ma'lumot bera olasizmi?,o'zgartirish_jo'natish_manzili,SHIPPING_ADDRESS,BIP
+Men yetkazib berish manzilimni, change_shipping_address,SHIPPING_ADDRESS,BL ni tuzatishga harakat qilaman
+Yetkazib berish manzilimni o'zgartirish haqida menga ma'lumot bera olasizmi?,change_shipping_address,SHIPPING_ADDRESS,BI
+Menga yetkazib berish manzili, change_shipping_address,SHIPPING_ADDRESS,BP o'zgarishi haqida ma'lumot kerak.
+Men manzilni o'zgartirishda yordam so'rayman, o'zgartirish_jo'natish_manzili,SHIPPING_ADDRESS,BLQ
+yetkazib berish manzilini o'zgartirishda yordam, jo'natish_manzilini o'zgartirish,SHIPPING_ADDRESS,B
+Men yetkazib berish manzilimni, change_shipping_address,SHIPPING_ADDRESS,BP ni o'zgartirish haqida ma'lumot olmoqchiman
+Menga yetkazib berish manzilimni o'zgartirishda yordam kerak, change_shipping_address,SHIPPING_ADDRESS,B
+yetkazib berish manzilimni yangilashga urinishni qo'llab-quvvatlaydi, change_shipping_address,SHIPPING_ADDRESS,BLM
+Men yetkazib berish manzilini o'zgartira olmayman, change_shipping_address,SHIPPING_ADDRESS,BELZ
+Yetkazib berish manzilini, change_shipping_address,SHIPPING_ADDRESS,BEP ni qanday o'zgartirishni bilmayman
+Yetkazib berish manzilimni o'zgartirish uchun nima qilishim kerakligini bilmayman,change_shipping_address,SHIPPING_ADDRESS,B
+Yetkazib berish manzilimni, change_shipping_address,SHIPPING_ADDRESS,BLQW ni tahrirlashda muammoga duch keldim
+Yuk tashish manzilini o'zgartirishda yordam kerak, change_shipping_address,SHIPPING_ADDRESS,B
+Yetkazib berish manzilini o'zgartira olamanmi?,o'zgartirish_jo'natish_manzili,SHIPPING_ADDRESS,BIP
+Yetkazib berish manzili o'zgarishi haqida qanday ma'lumot olsam bo'ladi?,change_shipping_address,SHIPPING_ADDRESS,BIP
+Yuk tashish manzilimni o'zgartirishda yordam kerak, change_shipping_address,SHIPPING_ADDRESS,B
+Menga bekor qilish to'lovlarini ko'rsating, check_cancellation_fee, CANCELLATION_FEE, BLM
+Menga bekor qilish jarimasini ko'rishda yordam kerak, check_cancellation_fee,CANCELLATION_FEE,BLZ
+Men bekor qilish to'lovini ko'rishim kerak, check_cancellation_fee,CANCELLATION_FEE,BL
+Bekor qilish to'lovini tekshirishga yordam bera olasizmi?,check_cancellation_fee,CANCELLATION_FEE,BIP
+Bekor qilish to'lovini qayerdan tekshirsam bo'ladi?,check_cancellation_fee,CANCELLATION_FEE,BI
+Bekor qilish to'lovlarini tekshirishda yordam kerak,check_cancellation_fee,CANCELLATION_FEE,BM
+Bekor qilish to'lovlarini qanday tekshirishni bilmayman, check_cancellation_fee,CANCELLATION_FEE,BMP
+Men muddatidan oldin bekor qilish jarimalarini tekshirishga harakat qilaman, check_cancellation_fee,CANCELLATION_FEE,BLM
+Agar shartnomani buzsam, mendan qancha haq olasiz?,check_cancellation_fee,CANCELLATION_FEE,BI
+Muddatidan oldin bekor qilish to'lovlarini qanday ko'rishni bilmayman, check_cancellation_fee,CANCELLATION_FEE,BELMQ
+muddatidan oldin chiqish uchun jarima ko'rsatish, check_cancellation_fee, CANCELLATION_FEE,BKL
+Men bekor qilish jazosini topa olmayapman, menga yordam kerak,check_cancellation_fee,CANCELLATION_FEE,BCELMQZ
+bekor qilish jarimalariga qarang, check_cancellation_fee, CANCELLATION_FEE, BLM
+Bekor qilish to'lovini tekshirishda yordam kerak,check_cancellation_fee,CANCELLATION_FEE,B
+Pul yechib olish to'lovini tekshirish uchun nima qilishim kerak, check_cancellation_fee, CANCELLATION_FEE, BILQ
+Pul yechib olish uchun to'lovni ko'rishga yordam bera olasizmi?,check_cancellation_fee,CANCELLATION_FEE,BIL
+Bekor qilish to'lovlarini qanday tekshiraman?,check_cancellation_fee,CANCELLATION_FEE,BIM
+Bekor qilish to'lovini tekshirish uchun nima qilishim kerakligini bilmayman,check_cancellation_fee,CANCELLATION_FEE,B
+Bekor qilish to'lovini tekshirish uchun nima qilishni bilmayman,check_cancellation_fee,CANCELLATION_FEE,BE
+Bekor qilish to'lovlarini tekshirish uchun nima qilishni bilmayman,check_cancellation_fee,CANCELLATION_FEE,BEM
+Muddatidan oldin bekor qilish to'lovlarini topa olmayapman, menga yordam bera olasizmi?,check_cancellation_fee,CANCELLATION_FEE,BCEILM
+Bekor qilish to'lovlarini qanday tekshirishim mumkin?,check_cancellation_fee,CANCELLATION_FEE,BIM
+Bekor qilish to'lovini qanday tekshirishni bilmayman,check_cancellation_fee,CANCELLATION_FEE,B
+Bekor qilish jarimasini ko'rish uchun nima qilishim kerak?,check_cancellation_fee,CANCELLATION_FEE,BIL
+Bekor qilish to'lovini tekshirish uchun nima qilishni bilmayman,check_cancellation_fee,CANCELLATION_FEE,B
+Pul yechib olish uchun to'lovlarni tekshirishim kerak, menga yordam bera olasizmi,check_cancellation_fee,CANCELLATION_FEE,BCILMQ
+Hisob-fakturamni tezda ko'rib chiqishga yordam bera olasizmi?,check_invoice,INVOICE,BIP
+O'tgan oydagi hisob-fakturalarni qanday topishni bilmayman,check_invoice,INVOICE,BM
+Men iyun oyidagi hisob-fakturalarni topishda yordam so'rayman, check_invoice, INVOICE, BM
+Menga hisob-fakturalarimni tekshirishda yordam kerak, check_invoice, INVOICE, BM
+Men hisob-fakturalarimni topishim kerak,check_invoice,INVOICE,BM
+Menga 7 oy avvalgi schyot-fakturalarni topishda yordam kerak, check_invoice,INVOICE,BM
+Olti oy avvalgi hisob-fakturani topishga yordam bera olasizmi?,check_invoice,INVOICE,BIMP
+oxirgi xaridim bo'yicha hisob-fakturani topishda yordam, check_invoice,INVOICE,B
+Men 6 oy avvalgi hisob-fakturani tezda ko'rib chiqishim kerak,check_invoice,INVOICE,BM
+oxirgi xaridim bo'yicha hisob-fakturalarni topishga yordam bering, check_invoice,INVOICE,BM
+10 ta xariddan oldingi fakturalarni ko'rsating,check_invoice,INVOICE,BM
+O'n bir oy avvalgi hisob-fakturalarni qanday tekshirishim mumkin?,check_invoice,INVOICE,BIMP
+Oktyabr oyidagi hisob-fakturalarni topishga yordam bering, check_invoice, INVOICE, BM
+Faktura,check_invoice,INVOICE,B ni tekshirish uchun nima qilishim kerakligini bilmayman
+Oktyabr oyidagi hisob-fakturalarni qanday topish mumkin?,check_invoice,INVOICE,BIM
+Men hisob-fakturalarimni tezda ko'rib chiqishim kerak, check_invoice, INVOICE, BM
+Menga hisob-fakturani topishga yordam bera olasizmi?,check_invoice,INVOICE,BIP
+Men 10 ta xariddan oldingi fakturalarni tekshirmoqchiman,check_invoice,INVOICE,BMP
+Hisob-fakturalarimni qanday tekshirish mumkin?,check_invoice,INVOICE,BIM
+Avgust oyidagi hisob-fakturalarni qanday tekshirishni bilmayman,check_invoice,INVOICE,BEM
+o'tgan oydagi fakturalarni tekshirish,check_invoice,INVOICE,BKM
+Yanvar oyidan boshlab hisob-fakturani tekshirish,check_invoice,INVOICE,BK
+Men hisob-fakturalarimga qanday qilib tezda qarashni bilmayman, check_invoice,INVOICE,BEM
+May oyidagi schyot-fakturalarni tezda ko'rib chiqishga yordam bera olasizmi?,check_invoice,INVOICE,BIM
+Fakturalarimni tekshirib ko'rsam bo'ladimi?,check_invoice,INVOICE,BIMP
+Men fakturalarni qanday tekshirishni bilmayman, check_invoice,INVOICE,BEM
+o'tgan oydagi fakturani tekshirish,check_invoice,INVOICE,BK
+menga faktura,check_invoice,INVOICE,B ni topishga yordam bering
+Sentyabr oyidagi hisob-fakturalarni topa olmayapman, check_invoice, INVOICE, BEM
+Menga check_invoice,INVOICE,BM hisob-fakturalarimni tezda ko'rib chiqishda yordam kerak.
+Men hisob-fakturalarimga, check_invoice, INVOICE, BM ga tezda nazar tashlamoqchiman
+Qabul qilingan to'lov variantlarini ko'rishim kerak, check_payment_methods, PAYMENT, BL
+To'lov usullarini qanday tekshirishni bilmayman, check_payment_methods, TO'LOV, BEL
+To'lov usullarini ro'yxatlash uchun nima qilishim kerakligini bilmayman, check_payment_methods, TO'LOV, BLQ
+Qanday to'lov usullari mavjudligini tekshirishga yordam bera olasizmi?,check_payment_methods,TO'LOV,BI
+Qaysi to'lov usullari mavjudligini tekshirishda yordam,to'lov_usulini_tekshirish,TO'LOV,B
+Ruxsat etilgan to'lov usullari qanday?,check_to'lov_methods,TO'LOV,BI
+Mavjud to'lov usullarini qayerda tekshirish mumkin?,check_to'lov_methods,TO'LOV,BIL
+Qaysi to'lov usullarini qabul qilishingizni menga ko'rsatib bera olasizmi?,check_payment_methods,TO'LOV,BIP
+Qabul qilingan to'lov usullaringizni ro'yxatlashda yordam so'rayman, check_payment_methods, PAYMENT, BL
+Qabul qilingan to'lov variantlaringizni ko'rish uchun menga yordam kerak, check_payment_methods, TO'LOV, BL
+Qaysi to'lov usullari mavjudligini tekshirishga yordam bering,to'lov_usulini_tekshirish,TO'LOV,B
+Qaysi to'lov usullarini qabul qilishingizni tekshirishga harakat qilaman,check_payment_methods,TO'LOV,B
+Menga qaysi to'lov usullariga ruxsat berilganligini tekshirishda yordam kerak,check_to'lov_methods,TO'LOV,BLQ
+Qaysi to'lov usullari qabul qilinishini qanday tekshiraman,to'lov_usulini_tekshirish,TO'LOV,BILQW
+Qaysi to'lov usullari mavjudligini qayerdan tekshirish mumkin?,check_to'lov_methods,TO'LOV,BI
+Ruxsat etilgan to'lov usullarini tekshirishda menga yordam bera olasizmi?,check_payment_methods,TO'LOV,BIP
+Ruxsat etilgan to'lov usullarini ayting,check_to'lov_methods,TO'LOV,B
+Ruxsat berilgan to'lov usullarini qanday tekshirishni bilmayman,check_payment_methods,TO'LOV,BP
+Ruxsat berilgan to'lov usullarini qanday tekshirishni bilmayman,check_payment_methods,TO'LOV,BE
+Qaysi to'lov usullariga ruxsat berilganligini tekshirishim kerak, yordam bering, check_payment_methods, TO'LOV, BCLQ
+Qaysi to'lov usullari qabul qilinishini tekshirish mumkinmi?,check_to'lov_methods,TO'LOV,BIL
+Qaysi to'lov usullari mavjudligini qayerdan tekshirishim mumkin?,check_to'lov_methods,TO'LOV,BIP
+Ruxsat etilgan to'lov usullarini tekshirishda yordam so'rayman, check_payment_methods, TO'LOV, B
+Ruxsat etilgan to'lov usullarini tekshirib ko'rsam bo'ladimi?,check_to'lov_methods,TO'LOV,BI
+Ruxsat etilgan to'lov usullarini tekshirishda menga yordam bering,check_payment_methods,TO'LOV,B
+Qabul qilingan to'lov usullarini ko'rish, check_payment_methods, TO'LOV, BKL
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshirib ko'rmoqchiman,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirishga harakat qilaman,check_refund_policy,REFUND,B
+Qaytarishlar odatda qancha vaqt olishini tekshirishga yordam bering,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirib ko'rsam bo'ladimi?,check_refund_policy,REFUND,BI
+Qaytarish siyosatingizni tekshirishda menga yordam bera olasizmi?,check_refund_policy,REFUND,BI
+Pulni qaytarish siyosatingizni tekshirishda yordam, check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshiring,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini ko'rsata olasizmi?,check_refund_policy,REFUND,BI
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshirishga yordam bering,check_refund_policy,REFUND,B
+Qaytarish siyosatingizni qanday tekshirishim mumkin?,check_refund_policy,REFUND,BIP
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirishda yordam bering,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshirishga yordam bering,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkin?,check_refund_policy,REFUND,BI
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirishda yordamga muhtojman,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshiring,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirishda yordam,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirish bo'yicha yordam,check_refund_policy,REFUND,B
+Pulni qaytarish siyosatingizni qanday tekshirishni bilmayman,check_refund_policy,REFUND,B
+Qaytarishlar qancha vaqt olishini tekshirishga yordam bera olasizmi?,check_refund_policy,REFUND,BIP
+Qaytarishlar odatda qancha vaqt olishini tekshirish uchun menga yordam kerak,check_refund_policy,REFUND,B
+Men sizning pulni qaytarish siyosatingizni,check_refund_policy,REFUND,BP ni tekshirib ko'rmoqchiman
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirib ko'rmoqchiman,check_refund_policy,REFUND,B
+Qaytarish siyosatingizni qayerda tekshirish mumkin?,check_refund_policy,REFUND,BI
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshirishda yordam bering,check_refund_policy,REFUND,B
+Pulni qaytarish siyosatingizni ko'rsata olasizmi?,check_refund_policy,REFUND,BIP
+Pulni qaytarish siyosatingizni tekshirishim kerak,check_refund_policy,REFUND,B
+Qaytarish siyosatingizni tekshirish uchun nima qilishim kerak?,check_refund_policy,REFUND,BI
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkin?,check_refund_policy,REFUND,BI
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshirishda yordam,check_refund_policy,REFUND,B
+Qaysi hollarda pulni qaytarib berishni so'rashim mumkinligini tekshirib ko'rsam bo'ladimi?,check_refund_policy,REFUND,BIP
+Qaytarish siyosatingizni tekshirish uchun nima qilishim kerakligini bilmayman,check_refund_policy,REFUND,B
+Qaysi hollarda pulimni qaytarib olishni so'rashim mumkinligini tekshirib ko'rsam bo'ladimi?,check_refund_policy,REFUND,BI
+Pulni qaytarish siyosatingizni qanday tekshiraman?,check_refund_policy,REFUND,BI
+Qaytarishlar odatda qancha vaqt olishini ko'rsata olasizmi?,check_refund_policy,REFUND,BI
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini ko'rsatib bera olasizmi?,check_refund_policy,REFUND,BIP
+Qaysi hollarda pulni qaytarib olishni so'rashim mumkinligini tekshirib ko'rsam bo'ladimi?,check_refund_policy,REFUND,BIP
+Qaytarish siyosatingizni tekshirishda yordam so'rayman,check_refund_policy,REFUND,B
+biznesingizga qarshi shikoyat qilishimga yordam bering, shikoyat, fikr-mulohaza, B
+Men sizning biznesingizga qarshi shikoyat qilish uchun qo'ng'iroq qilaman, shikoyat, fikr-mulohaza, B
+Menga sizning biznesingizga qarshi shikoyat qilish, shikoyat, fikr-mulohaza, B uchun yordam kerak.
+Biznesingizga qarshi da'vo qo'zg'atishda menga yordam bera olasizmi?, shikoyat, fikr-mulohaza, BILZ
+Menga sizning biznesingizga qarshi shikoyat qilish, shikoyat qilish, fikr-mulohaza, B uchun yordam kerak.
+Men iste'molchining shikoyatini, shikoyatini, fikr-mulohazasini, BELQW ni qanday qilishni bilmayman.
+Sizning xizmatingiz menga da'vo, shikoyat, fikr-mulohaza, BCELQZ topshirishda yordam berishidan mamnun emasman.
+Men mijozning da'vosi, shikoyati, fikr-mulohazasi, BLQ topshirishda yordam so'rayman
+Menga tashkilotingizga qarshi da'vo arizasi, shikoyat, fikr-mulohaza, BLQ bo'yicha yordam kerak
+Men sizning ishingizdan qoniqmadim, shikoyat qiling, shikoyat qiling, fikr-mulohaza bildiring, BCEL
+kompaniyangizga qarshi iste'molchi shikoyatini berishda yordam berish, shikoyat, fikr-mulohaza, BL
+Menga sizning kompaniyangizga qarshi shikoyat, shikoyat, fikr-mulohaza, BLQ ga qarshi shikoyat qilishda yordam kerak
+Men sizning kompaniyangizga qarshi shikoyat qilmoqchiman, shikoyat, fikr-mulohaza, BL
+Sizning biznesingizga qarshi shikoyat qila olamanmi?, shikoyat, fikr-mulohaza, BIL
+mijozning shikoyati, shikoyati, fikr-mulohazasi, BLQW bo'yicha yordam olishni istayman
+Shikoyat, shikoyat, fikr-mulohaza, B yozish uchun nima qilishim kerakligini bilmayman
+Shikoyat qilishda menga yordam bera olasizmi?, shikoyat, fikr-mulohaza, BI
+iste'molchi da'vosi, shikoyati, fikr-mulohazasi, BLQ uchun yordamga muhtoj
+kompaniyangizga qarshi iste'molchi da'vosini qo'zg'atishga yordam bering, shikoyat qiling, fikr-mulohaza bildiring, BL
+Men shikoyat, shikoyat, fikr-mulohaza, B uchun qo'ng'iroq qilyapman
+Sizning kompaniyangizga qarshi iste'molchi shikoyatini topshirishda menga yordam bering, shikoyat, fikr-mulohaza, BLQ
+shikoyat yozishda menga yordam bering, shikoyat, fikr-mulohaza, B
+asosiy da'vo, shikoyat, FIKR-MULOQ, BLZ
+Mijozlarga xizmat ko'rsatish qachon mavjudligini qanday tekshirish mumkin?,contact_mijozlarga_xizmat_ko'rsatish,CONTACT,BI
+Men mijozlarga xizmat ko'rsatish, contact_customer_service, CONTACT, BP bilan bog'lanmoqchiman
+Men mijozlarga xizmat ko'rsatish, contact_customer_service, CONTACT, B bilan bog'lanishga harakat qilyapman
+Mijozlarga xizmat ko'rsatish qachon ishlaydi?,mijozlarga xizmat ko'rsatish_bo'limiga_murojaat_berish,CONTACT,BI
+Buni qanday qilish kerakligi haqida mijozlarni qo'llab-quvvatlash xizmati bilan gaplashish kerak, mijozlarga xizmat ko'rsatish_xizmati, CONTACT, BCILQZ
+Mijozlarni qo'llab-quvvatlash, contact_customer_service, CONTACT, BLQ bilan bog'lanish uchun menga yordam kerak.
+Mijozlarga xizmat ko'rsatish soatlarini tekshirishga yordam bering, contact_customer_service,CONTACT,B
+Men mijozlarga yordam, contact_customer_service, CONTACT, BLW bilan gaplashishga harakat qilyapman
+Mijozlarga xizmat ko'rsatish markaziga qaysi soatlarda murojaat qilishim mumkinligini ayting, mijozlarga xizmat ko'rsatish markazi bilan bog'laning, CONTACT, B
+Mijozlarni qo'llab-quvvatlash xizmatiga qaysi soatlarda murojaat qilishim mumkinligini qanday tekshiraman?,contact_customer_service,CONTACT,BIL
+Mijozlarga xizmat ko'rsatish, contact_customer_service, CONTACT, BE bilan bog'lanish uchun nima qilishim kerakligini bilmayman.
+Men mijozlarga xizmat ko'rsatish, contact_customer_service, CONTACT, B bilan bog'lanishim kerak
+Mijozlarni qo'llab-quvvatlash, contact_customer_service, CONTACT, BL bilan bog'lanish uchun yordam kerak
+Mijozlarga xizmat ko'rsatish bo'limiga qaysi soatlarda murojaat qilishim mumkinligini tekshirishim kerak, contact_customer_service,CONTACT,B
+Mijozlarga xizmat ko'rsatish bo'limiga qachon murojaat qilishim mumkinligini ayta olasizmi?,contact_customer_service,CONTACT,BI
+Mijozlarga xizmat ko'rsatish qachon ishlayotganini tekshirishim kerak, contact_customer_service,CONTACT,B
+Mijozlarni qo'llab-quvvatlash, contact_customer_service, CONTACT, BELQZ bilan qanday bog'lanishni bilmayman
+Mijozlarga xizmat ko'rsatish, mijozlarga xizmat ko'rsatish_bo'limi, CONTACT, BEP bilan qanday bog'lanishni bilmayman
+Mijozlarga xizmat ko'rsatish bo'limiga murojaat qilish uchun nima qilishni bilmayman, contact_customer_service,CONTACT,BE
+Menga mijozlarni qo'llab-quvvatlash, mijozlarga xizmat ko'rsatish_bo'limi, CONTACT, BLQZ kabi xizmatlarda yordam kerak.
+Men mijozlarga xizmat ko'rsatish, contact_customer_service, CONTACT, BL bilan gaplashmoqchiman
+Mijozlarga xizmat ko'rsatish soatlarini tekshirishga harakat qilaman, contact_customer_service,CONTACT,B
+Men mijozlarga xizmat ko'rsatish, contact_customer_service, CONTACT,B bilan bog'lanishim kerak
+Mijozlarga xizmat ko'rsatish bo'limiga qanday murojaat qilishni bilmayman, mijozlarga xizmat ko'rsatish_bo'limiga_murojaat_qiling, ALOQA, B
+operator bilan gaplashishda yordam, contact_human_agent, CONTACT, BLZ
+Menga jonli agent, contact_human_agent, CONTACT, BILPQ bilan gaplashishda yordam bera olasizmi?
+odam bilan gaplashishga yordam berish,contact_human_agent,CONTACT,BL
+Men odam bilan nima gaplashishni bilmayman,contact_human_agent,CONTACT,BLQ
+Kimdir bilan gaplashishga yordam bering,contact_human_agent,CONTACT,BLZ
+Agent bilan bog'lanishda yordam,contact_human_agent,CONTACT,B
+Men agent,contact_human_agent,CONTACT,BZ bilan bog'lanmoqchiman
+Men kimdir bilan gaplashishda yordam so'rayman, contact_human_agent, CONTACT, BLQZ
+Men odam bilan qanday qilib suhbatlashishni bilmayman,contact_human_agent,CONTACT,BL
+kimdir bilan gaplashishga yordam berish,contact_human_agent,CONTACT,BL
+Siz umuman yordam bermayapsizmi, menga agent bilan gaplashishda yordam bera olasizmi, contact_human_agent, CONTACT, BCEILQ
+Agent bilan bog'lanishga yordam bera olasizmi?,contact_human_agent,CONTACT,BIP
+agent bilan bog'laning,inson_agent bilan bog'laning,CONTACT,B
+Agent bilan gaplashishimga yordam bera olasizmi?,contact_human_agent,CONTACT,BI
+kimdir bilan gaplashishda yordam,contact_human_agent,CONTACT,BL
+Jonli agent bilan suhbatlashish uchun nima qilishim kerakligini bilmayman,contact_human_agent,CONTACT,BELQ
+Menga jonli agent, contact_human_agent, CONTACT, BL bilan gaplashishda yordam kerak
+Agent bilan gaplashishimga yordam bera olasizmi?,contact_human_agent,CONTACT,BILP
+Kimdir bilan gaplashishda yordam kerak,contact_human_agent,CONTACT,BLQ
+Agent bilan nima qilishimni bilmayman,contact_human_agent,CONTACT,BZ
+Jonli agent bilan suhbatlashish, contact_human_agent, CONTACT, BL
+agent,contact_human_agent,CONTACT,BL bilan gaplashishimga yordam bering
+Men agent bilan bog'lanmoqchiman,contact_human_agent,CONTACT,B
+Hunan agenti bilan gaplashishda yordam kerakmi?,contact_human_agent,CONTACT,BLQZ
+agent bilan gaplashing,contact_human_agent,CONTACT,B
+Agent bilan gaplashish uchun nima qilishim kerak?,contact_human_agent,CONTACT,BI
+Kimdir bilan gaplashish uchun nima qilishim kerakligini bilmayman,contact_human_agent,CONTACT,BLQ
+agent,contact_human_agent,CONTACT,BK bilan gaplashing
+Yordamchi, contact_human_agent, CONTACT, BCELQZ bilan gaplashishga yordam berayotganingizni tushunmayapman
+menga agent,contact_human_agent,CONTACT,B ni o'tkazing
+Agent,contact_human_agent,CONTACT,BEP bilan qanday gaplashishni bilmayman
+Agent,contact_human_agent,CONTACT,BE bilan gaplashish uchun nima qilishim kerakligini bilmayman.
+Men agent,contact_human_agent,CONTACT,B bilan bog'lanishda yordam so'rayman
+Men agent,contact_human_agent,CONTACT,BE bilan gaplasha olmayapman
+Men agent,contact_human_agent,CONTACT,B bilan gaplashmoqchiman
+Agent bilan bog'lanishga yordam bera olasizmi?,contact_human_agent,CONTACT,BIP
+agent bilan gaplashing,contact_human_agent,CONTACT,BL
+yordamchi, contact_human_agent, CONTACT, BL bilan gaplashing
+Menga kimdir bilan gaplashishda yordam kerak, contact_human_agent, CONTACT, BL
+Jonli agent bilan qanday gaplashishni bilmayman, contact_human_agent, CONTACT, BLQ
+Siz yordam bermayapsizmi, menga jonli agent bilan gaplashishda yordam bera olasizmi, contact_human_agent, CONTACT, BCEILQ
+agent bilan gaplashishda yordam kerak, contact_human_agent, CONTACT, BLQ
+Boshqa standart hisob yaratish uchun nima qilishni bilmayman,create_account,ACCOUNT,BLQ
+Menga yangi foydalanuvchi hisobini yaratishda yordam kerak, create_account,ACCOUNT,BLQZ
+Menga akkaunt ochishda yordam kerak,create_account,ACCOUNT,BLW
+Boshqa onlayn akkaunt yaratishim kerak, buni qanday qilsam bo'ladi,create_account,ACCOUNT,BCILQZ
+Men hali sizning mijozingiz emasman, menga ro'yxatdan o'tish, create_account,ACCOUNT,BCELZ bo'yicha yordam kerak
+Men qanday qilib ro'yxatdan o'tishni, yaratishni, ACCOUNT ni, BE ni bilmayman
+boshqa hisob ochishda yordam kerak,create_account,ACCOUNT,BLQ
+Men yangi foydalanuvchi hisobini yaratishga harakat qilaman, create_account,ACCOUNT,BL
+yangi freemium hisobini ochishda yordam kerak,create_account,ACCOUNT,BLQ
+Men hisob yaratmoqchiman,create_account,ACCOUNT,B
+Men mijoz emasman, ro'yxatdan o'tish, account_create,ACCOUNT,BCELZ ga yordam bering
+Qanday qilib hisob yaratishim mumkin?,create_account,ACCOUNT,BI
+Menga yangi hisob ochishda yordam bera olasizmi, create_account,ACCOUNT,BILQ
+yangi foydalanuvchi hisobini yaratishda yordam kerakmi,create_account,ACCOUNT,BLQ
+Kelinim uchun boshqa hisob ochishimga yordam bera olasizmi?,create_account,ACCOUNT,BIL
+Men hali a'zo emasman, ro'yxatdan o'tish, account_create,ACCOUNT,BCELQZ uchun yordam kerak
+menga boshqa foydalanuvchi hisobini ochishda yordam bering,create_account,ACCOUNT,BL
+Men erim uchun yana bir onlayn hisob ochishda yordam berishni xohlayman,create_account,ACCOUNT,BLQZ
+Men ro'yxatdan o'tmaganman, foydalanuvchi hisobini ochishda yordam kerak, create_account,ACCOUNT,BCELZ
+otam uchun yangi foydalanuvchi hisobini ochishda yordam kerak,create_account,ACCOUNT,BLQ
+ro'yxatdan o'tish mumkinmi?,create_account,ACCOUNT,BIP
+Yangi hisob ochish uchun nima qilishim kerak,create_account,ACCOUNT,BILQ
+Menga onlayn akkaunt yaratishda yordam kerak,create_account,ACCOUNT,BL
+Menga ro'yxatdan o'tish,create_account,ACCOUNT,B da yordam kerak
+Men boshqa hisob yaratishim kerak,create_account,ACCOUNT,BLQ
+Hisobni o'chirib tashlashim mumkinmi?,o'chirish_hisobi,ACCOUNT,BI
+Men foydalanuvchi hisoblarini o'chirish, delete_account,ACCOUNT,BMP haqida ma'lumot olmoqchiman
+Men hisobni o'chirmoqchiman,delete_account,ACCOUNT,B
+hisobni o'chirishda yordam,o'chirish_account,ACCOUNT,B
+Onlayn akkauntimni qanday o'chirib tashlayman,o'chirish_account,ACCOUNT,BILQ
+hisobimni o'chirishda yordam,hisobni o'chirish,ACCOUNT,B
+Hisobimni o'chirish mumkinmi?,o'chirish_hisobi,ACCOUNT,BI
+Men foydalanuvchi hisobini o'chirish,delete_account,ACCOUNT,B haqida ma'lumot olmoqchiman
+Hisobni o'chirib tashlashim mumkinmi?,o'chirish_hisobi,ACCOUNT,BI
+Hisobni o'chirib tashlashim mumkinmi?,delete_account,ACCOUNT,BILZ
+Standart hisobni bekor qilish uchun nima qilishni bilmayman,delete_account,ACCOUNT,BL
+Men,delete_account,ACCOUNT,BP hisobini o'chirmoqchiman
+Foydalanuvchi hisobini o'chirish haqida ko'proq ma'lumot bera olasizmi?,delete_account,ACCOUNT,BIM
+Hisobni o?chirish uchun nima qilishim kerak?,o?chirish_hisobi,ACCOUNT,BI
+Hisobni o'chirishda yordam kerak,delete_account,ACCOUNT,B
+Hisobni qanday o'chirish mumkin?,hisobni_o'chirish,HISOB,BI
+Hisobimni o'chirish uchun nima qilishim kerakligini bilmayman,delete_account,ACCOUNT,B
+Hisobimni o'chirib tashlashim mumkinmi?,o'chirish_hisobi,ACCOUNT,BIP
+Hisobimni o'chirishda yordam so'rayman,delete_account,ACCOUNT,B
+Onlayn hisobni qanday bekor qilishni bilmayman,delete_account,ACCOUNT,BEL
+hisobni o'chirishda yordam,o'chirish_account,ACCOUNT,B
+Hisobni o?chirishda menga yordam bera olasizmi?,delete_account,ACCOUNT,BIP
+hisobimni o'chirishga yordam,o'chirish_hisobi,ACCOUNT,B
+Foydalanuvchi hisobini o'chirish haqida menga ma'lumot bera olasizmi?,delete_account,ACCOUNT,BI
+Menga ikkilamchi hisobni bekor qilishda yordam kerak,delete_account,ACCOUNT,BLQW
+Menga ikkinchi darajali hisobni yopishda yordam kerak, delete_account,ACCOUNT,BL
+Hisobni qanday o'chirishni bilmayman,delete_account,ACCOUNT,B
+Ikkilamchi hisobimni bekor qilish bilan bog'liq muammo bor, delete_account,ACCOUNT,BL
+Foydalanuvchi hisobini o'chirish haqida menga ma'lumot bera olasizmi?,delete_account,ACCOUNT,BIMP
+Yetkazib berish uchun qanday variantlarni tanlashim mumkinligini ko'rsata olasizmi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIMP
+Men qanday yetkazib berish imkoniyatlarim borligini tekshirib ko'rmoqchiman, yetkazib berish_opsiyalari, YETKAZIB BERISH, BMP
+Men qanday yetkazib berish imkoniyatlarim borligini bilish uchun qo'ng'iroq qilyapman, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+Siz taklif qilayotgan yetkazib berish variantlarini qanday tekshirishni bilmayman, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+Menga yetkazib berish variantlari, yetkazib berish_opsiyalari, YETKAZIB BERISH, B haqida ma'lumot kerak.
+Menga qanday yetkazib berish variantlarini taklif qilayotganingizni ko'rsating,yetkazib berish_variantlari,YETKAZIB BERISH,BM
+Yetkazib berish uchun qanday variantlarim borligini tekshirib ko'rmoqchiman, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+Yetkazib berish variantlarini tekshirishda yordam, yetkazib berish_opsiyalari, YETKAZIB BERISH, B
+Yetkazib berish variantlari, yetkazib berish_opsiyalari, YETKAZIB BERISH, B ni tekshirishda yordam so'rayman.
+Yetkazib berish uchun qanday variantlar mavjudligini tekshirib ko'rsam bo'ladimi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIMP
+Men qanday yetkazib berish variantlari mavjudligini tekshirish uchun qo'ng'iroq qilaman, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+yetkazib berish, yetkazib berish_opsiyalari, YETKAZIB BERISH, B parametrlarini tekshirish
+Menga yetkazib berish, yetkazib berish_opsiyalari, YETKAZIB BERISH, B variantlarini tekshirishda yordam kerak.
+Yetkazib berish uchun qanday variantlarim borligini tekshirishga yordam bera olasizmi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIM
+Yetkazib berish uchun qanday variantlar mavjudligini tekshirishim kerak, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+Qaysi yetkazib berish variantlarini tanlashim mumkinligini tekshirishda yordam,yetkazib berish_opsiyalari,YETKAZIB BERISH,BM
+Yetkazib berish uchun qanday variantlar mavjudligini tekshirishda yordam, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+Yetkazib berish variantlarini, yetkazib berish_opsiyalarini, YETKAZIB BERISHNI, B ni tekshirishda menga yordam bering
+Yetkazib berish uchun qanday variantlarim borligini qayerdan tekshiraman?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIM
+Menga qanday yetkazib berish imkoniyatlari borligini ko'rsata olasizmi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIM
+Yetkazib berish, yetkazib berish_opsiyalari, YETKAZIB BERISH, BEP kabi variantlarni qanday tekshirishni bilmayman.
+Yetkazib berish imkoniyatlarim borligini qayerdan tekshirishim mumkin?,yetkazib berish_variantlari,YETKAZIB BERISH,BIMP
+Yetkazib berishning qanday variantlari mavjudligini tekshirishga yordam bering, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+Yetkazib berish variantlari haqida qanday ma'lumot olsam bo'ladi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIP
+Yetkazib berish variantlari, yetkazib berish_opsiyalari, YETKAZIB BERISH, B haqida ko'proq ma'lumot bering
+Qanday yetkazib berish variantlari mavjudligini ko'rsata olasizmi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIMP
+yetkazib berish imkoniyatlarim borligini tekshirishda yordam, yetkazib berish_opsiyalari, YETKAZIB BERISH, BM
+Yetkazib berish variantlarini qayerda tekshirishim mumkin?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIP
+Qaysi yetkazib berish variantlarini tanlashim mumkinligini tekshirib ko'rsam bo'ladimi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIM
+Men yetkazib berish, yetkazib berish_opsiyalari, YETKAZIB BERISH, B variantlarini tekshirish uchun qo'ng'iroq qilyapman.
+Yetkazib berish uchun qanday variantlarim borligini tekshirishga yordam bera olasizmi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIMP
+Menga qanday yetkazib berish variantlarini tanlashim mumkinligini ko'rsatib bera olasizmi?,yetkazib berish_opsiyalari,YETKAZIB BERISH,BIMP
+Yetkazib berish qancha vaqt olishini tekshirish uchun yordam kerak, yetkazib berish_period, YETKAZIB BERISH, B
+Buyumim qachon yetib kelishini qayerdan tekshirishim mumkin?,yetkazib berish_davr,YETKAZIB BERISH,BIP
+Yetkazib berish qancha vaqt ketishini qayerdan tekshirish mumkin?,yetkazib berish_davr,YETKAZIB BERISH,BI
+Yetkazib berish qancha vaqt olishini tekshirishga harakat qilyapman,yetkazib berish_period,YETKAZIB BERISH,B
+Menga mahsulotni qancha vaqt ichida kutishim mumkinligini tekshirish uchun yordam kerak, yetkazib berish_davr, yetkazib berish, B
+Yetkazib berish muddati, yetkazib berish_davri, YETKAZIB BERISH, B haqida ma'lumot bering
+Yetkazib berish muddati, yetkazib berish muddati, yetkazib berish muddati, B ni qachon kutishim mumkinligini bilish uchun qo'ng'iroq qilyapman.
+Menga yetkazib berish muddati, yetkazib berish_davr, YETKAZIB BERISH, B haqida ma'lumot kerak
+Yetkazib berish qancha vaqt olishini ko'rsatib bera olasizmi?,yetkazib berish_davr,YETKAZIB BERISH,BIP
+Yetkazib berish muddatlari, yetkazib berish_davrlari, YETKAZIB BERISH, BE haqida ma'lumot topishga harakat qilyapman
+Buyumim qachon yetib kelishini tekshirishda yordamga muhtojman, yetkazib berish_davr, yetkazib berish, B
+Buyumim qachon yetib kelishini qanday tekshirishim mumkin?,yetkazib berish_davr,YETKAZIB BERISH,BIP
+Yetkazib berish muddatlari haqida ma'lumotni qaerdan olsam bo'ladi?,yetkazib berish_davri,YETKAZIB BERISH,BI
+Yetkazib berish muddatlarini, yetkazib berish_davrini, YETKAZIB BERISHNI, BE ni topishga harakat qilyapman
+Yetkazib berish qancha vaqt oladi?,yetkazib berish_davri,YETKAZIB BERISH,BI
+Buyumim qachon yetib kelishini ko'rsating,yetkazib berish_davr,YETKAZIB BERISH,B
+Buyumim qachon yetib kelishini qanday tekshirishni bilmayman, yetkazib berish_period, YETKAZIB BERISH, BP
+Buyumim qachon yetib kelishini qanday tekshirish mumkin?,yetkazib berish_davr,YETKAZIB BERISH,BI
+Yetkazib berish muddatlari, yetkazib berish_davri, YETKAZIB BERISH, B haqida bilmoqchiman
+Buyumim qachon yetib kelishini ko'rsata olasizmi?,yetkazib berish_davr,YETKAZIB BERISH,BIP
+Yetkazib berish qancha vaqt olishini tekshirishga yordam bera olasizmi?,yetkazib berish_davr,YETKAZIB BERISH,BIP
+Yetkazib berishim qachon yetib kelishini tekshirishga yordam bera olasizmi?,yetkazib berish_davr,YETKAZIB BERISH,BI
+Buyumim qachon yetib kelishini qanday tekshirish mumkin?,yetkazib berish_davr,YETKAZIB BERISH,BI
+Yetkazib berishni qancha vaqt kutishim mumkinligini tekshirish uchun yordam, yetkazib berish_davr, YETKAZIB BERISH, B
+Yetkazib berishni qancha vaqt kutishim mumkinligini ko'rsating, yetkazib berish_davr, YETKAZIB BERISH, B
+Yetkazib berish muddati, yetkazib berish_davri, YETKAZIB BERISH, B haqida ma'lumot
+Buyumim qachon yetib kelishini qanday tekshirishim mumkin?,yetkazib berish_davr,YETKAZIB BERISH,BI
+Buyumni qancha vaqt ichida kutib olishimni tekshirishga yordam bera olasizmi?,yetkazib berish_davr,YETKAZIB BERISH,BIP
+Buyumim qachon yetib kelishini tekshirishda yordam kerak, yetkazib berish_davr, YETKAZIB BERISH, B
+Yetkazib berish muddatlari, yetkazib berish_davri, YETKAZIB BERISH, BM haqida ko'proq ma'lumot bering
+Menga mahsulotni qancha vaqt ichida kutishim mumkinligini ko'rsating, yetkazib berish_davr, yetkazib berish, B
+Yetkazib berish qachon yetib kelishini qanday tekshirish mumkin?,yetkazib berish_davr,YETKAZIB BERISH,BI
+Yetkazib berish qancha vaqt olishini tekshirishda yordam so'rayman, yetkazib berish_period, YETKAZIB BERISH, B
+Yetkazib berish muddati haqida ma'lumotni qaerdan topsam bo'ladi?,yetkazib berish_davri,YETKAZIB BERISH,BI
+Yetkazib berish muddatlari, yetkazib berish_davri, YETKAZIB BERISH, BM haqida bilmoqchiman
+Men yetkazib berish muddatlari, yetkazib berish_davri, YETKAZIB BERISH, BMP haqida ma'lumot olmoqchiman
+Buyumim qachon yetib kelishini qanday tekshirishni bilmayman,yetkazib berish_period,YETKAZIB BERISH,BE
+Bu buyurtmani yetkazib berish muddati qancha?,yetkazib berish_davri,YETKAZIB BERISH,BI
+Profilimdagi ma'lumotlarni to'g'rilashga yordam bera olasizmi?,edit_account,ACCOUNT,BILMZ
+Hisobimdagi ma'lumotlarni qanday tahrirlashim mumkin?,edit_account,ACCOUNT,BIP
+Hisobimni qanday tahrirlashni bilmayman,edit_account,ACCOUNT,B
+Profilim,edit_account,ACCOUNT,BELQdagi ma'lumotlarni qanday o'zgartirishni bilmayman
+Hisobimni tahrirlashda yordam kerak,edit_account,ACCOUNT,B
+Shaxsiy ma'lumotlarimni tahrirlashda yordam bering,edit_account,ACCOUNT,B
+Foydalanuvchi ma'lumotlarini o'zgartirish uchun nima qilishim kerak?,edit_account,ACCOUNT,BILM
+Profilimdagi ma'lumotlarni o'zgartirishim kerak, menga yordam bering, edit_account,ACCOUNT,BCL
+Hisobimdagi ma'lumotlarni tahrirlashda yordam bera olasizmi?,edit_account,ACCOUNT,BI
+Menga foydalanuvchi ma'lumotlarini,edit_account,ACCOUNT,BL ni o'zgartirishda yordam kerak
+Foydalanuvchi profilim, edit_account, ACCOUNT, BLQ ma'lumotlarini yangilashda yordam kerak
+Shaxsiy ma'lumotlarimni tahrirlashga harakat qilyapman, edit_account,ACCOUNT,B
+hisobimdagi ma'lumotlarni tahrirlashga yordam bering, edit_account,ACCOUNT,B
+hisobimdagi ma'lumotlarni tahrirlashda yordam, edit_account,ACCOUNT,B
+Menga hisobim,edit_account,ACCOUNT,B ma'lumotlarini tahrirlashda yordam kerak
+Men hisobimni tahrirlashim kerak,edit_account,ACCOUNT,B
+Shaxsiy ma'lumotlarimni tahrirlash uchun nima qilishim kerak?,edit_account,ACCOUNT,BI
+Shaxsiy ma'lumotlarimni o'zgartirish uchun yordam kerak, edit_account,ACCOUNT,BLMQW
+Hisobimni tahrirlashim mumkinmi?,tahrirlash_hisobi,HISOB,BI
+Foydalanuvchi ma'lumotlarimning osmesini o'zgartirishim kerak, edit_account,ACCOUNT,BLMZ
+Foydalanuvchi profilim, edit_account, ACCOUNT, BLQW sahifalaridagi ma'lumotlarni tahrirlashda menga yordam bering.
+Hisobimni tahrirlash uchun nima qilishni bilmayman,edit_account,ACCOUNT,BE
+Hisobimdagi ma'lumotlarni qanday tahrirlash mumkin?,tahrirlash_hisobi,ACCOUNT,BI
+Men foydalanuvchi hisobimdagi ma'lumotlarni qanday o'zgartirishni bilmayman, edit_account,ACCOUNT,BELQZ
+Foydalanuvchi akkauntimni qanday o'zgartirishni bilmayman,edit_account,ACCOUNT,BELQ
+Menga hisobim,edit_account,ACCOUNT,B ma'lumotlarini tahrirlashda yordam kerak
+Shaxsiy ma'lumotlarimni, edit_account,ACCOUNT,BLM ni o'zgartirishda yordam so'rayman
+foydalanuvchi profilim,edit_account,ACCOUNT,BL sahifalaridagi ma'lumotlarni o'zgartirishga yordam bering
+Hisobimni tahrirlash uchun nima qilishim kerakligini bilmayman,edit_account,ACCOUNT,B
+Shaxsiy ma'lumotlarimni qanday tahrirlash mumkinligini bilmayman, edit_account,ACCOUNT,BEP
+Hisobimni qanday tahrirlashim mumkin?,edit_account,ACCOUNT,BIP
+Shaxsiy ma'lumotlarimni tahrirlashga yordam bering,edit_account,ACCOUNT,B
+Hisobimdagi ma'lumotlarni qanday tuzatishni bilmayman,edit_account,ACCOUNT,BELM
+Men hisobimdagi ma'lumotlarni tahrirlashim kerak, edit_account,ACCOUNT,B
+Foydalanuvchi profilimdagi ma'lumotlarni qanday yangilayman?,edit_account,ACCOUNT,BIL
+7 oy avvalgi schyot-fakturalarni qanday olishni bilmayman, get_invoice,INVOICE,BEMP
+2 ta avvalgi xaridlar bo'yicha hisob-fakturalarni qanday olsam bo'ladi?,get_invoice,INVOICE,BIM
+menga avvalgi xaridlardan birida olingan schyot-fakturalarni yuboring, get_invoice,INVOICE,BM
+o'tgan oydagi hisob-fakturani olishga yordam bering, get_invoice, INVOICE, B
+Aprel oyidagi hisob-fakturani qanday olishni bilmayman, get_invoice,INVOICE,BE
+oy avvalgi hisob-fakturani olishda menga yordam bering, get_invoice,INVOICE,BM
+menga fakturalarimni olishda yordam bering, get_invoice,INVOICE,BM
+Oxirgi xaridim bo'yicha schyot-fakturalarni olishda yordamga muhtojman, get_invoice,INVOICE,BM
+To'rt oy avvalgi schyot-fakturalarni menga yuborasizmi?,get_invoice,INVOICE,BIMP
+Menga hisob-fakturalarimni yubora olasizmi?,get_invoice,INVOICE,BIMP
+Menga get_invoice,INVOICE,BM hisob-fakturalarini olishda yordam kerak
+oxirgi xaridim bo'yicha schyot-fakturalarni olishga yordam bering, get_invoice,INVOICE,BM
+5 ta xariddan oldingi hisob-fakturani qayerdan olish mumkin?,get_invoice,INVOICE,BIM
+Men hisob-fakturamni olmoqchiman,get_invoice,INVOICE,B
+Men oxirgi xaridim bo'yicha hisob-fakturani olishda yordam so'rayman, get_invoice,INVOICE,B
+Menga hisob-fakturamni olishda yordam kerak, get_invoice,INVOICE,B
+Hisob-fakturalarni qanday olsam bo'ladi?,get_invoice,INVOICE,BIM
+9 ta xariddan oldingi fakturalarni qanday olsam bo'ladi?,get_invoice,INVOICE,BIM
+Faktura,get_invoice,INVOICE,BE ni olish uchun nima qilishim kerakligini bilmayman
+menga to'qqiz oy avvalgi schyot-fakturalarni yuboring,get_invoice,INVOICE,BM
+oxirgi xaridim bo'yicha hisob-fakturani olishda yordam bering, get_invoice,INVOICE,B
+menga fakturalarni olishda yordam bering, get_invoice,INVOICE,BM
+Mart oyidan hisob-fakturani olish uchun nima qilishni bilmayman,get_invoice,INVOICE,B
+o'tgan oydan hisob-fakturani olish,get_invoice,INVOICE,BK
+Men to'qqiz oy avvalgi hisob-fakturani olmoqchiman, get_invoice,INVOICE,BMP
+Men oxirgi xaridimdan, get_invoice,INVOICE,B, hisob-fakturani olishga harakat qilyapman
+menga faktura,get_invoice,INVOICE,B ni yuboring
+Hisob-fakturamni olish mumkinmi?,get_invoice,INVOICE,BI
+Men 2 ta avvalgi xaridlar bo'yicha hisob-fakturani olishga harakat qilyapman, get_invoice,INVOICE,BM
+Men hisob-fakturalarimni olish uchun qo'ng'iroq qilyapman,get_invoice,INVOICE,BM
+o'n oy avvalgi fakturalarni olish, get_invoice,INVOICE,BKM
+pulni qaytarib olishda yordam bering, qaytarib olish_qaytarib olish,QAYTARISH,B
+Menga pulni qaytarib olish kerak,get_refund,REFUND,B
+pulni qaytarib olishda yordam bering, qaytarib olish, qaytarib olish, B
+Men pulni qaytarib olishda yordam so'rayman, get_refund,REFUND,BM
+Qanday qilib pulni qaytarib olsam bo'ladi?,get_refund,REFUND,BI
+Menga pulni qaytarib olishda yordam kerak,get_refund,REFUND,B
+Men pulni qaytarib olishda yordam so'rayman,get_refund,REFUND,B
+Pulimni qaytarib olishga yordam bera olasizmi?,get_refund,REFUND,BIP
+Pulni qaytarib olish uchun nima qilishim kerakligini bilmayman,get_refund,REFUND,B
+qaytarib olishda yordam, qaytarib olish_qaytarilishi, QAYTARISH, B
+Pulimni qaytarib olish uchun nima qilishim kerakligini bilmayman,get_refund,REFUND,B
+Pulimni qaytarib olish uchun nima qilishim kerakligini bilmayman,get_refund,REFUND,BE
+Qanday qilib pulni qaytarib olishni bilmayman, get_refund,REFUND,BEMP
+Qaytarishlarni olishda yordam, qaytarib olishni olish, qaytarish, BM
+pulni qaytarib olishga yordam bering, qaytarib olish_qaytarib olish,QAYTARISH,B
+Pulimni qanday qaytarib olishni bilmayman,get_refund,REFUND,B
+Men pulni qaytarib olishda yordam so'rayman, get_refund,REFUND,B
+Pulni qanday qilib qaytarib olishni bilmayman,get_refund,REFUND,BEP
+Qanday qilib pulni qaytarib olsam bo'ladi?,get_refund,REFUND,BI
+Pulni qaytarib olishda yordam bera olasizmi?,get_refund,REFUND,BIMP
+Qachon pulim qaytariladi?,get_refund,REFUND,BI
+Qanday qilib pulni qaytarib olishni bilmayman,get_refund,REFUND,B
+Men pulni qaytarib olishni xohlayman,get_refund,REFUND,BM
+Men pulimni qaytarib olishga harakat qilyapman,get_refund,REFUND,B
+Pulni qaytarib olish uchun nima qilishni bilmayman,get_refund,REFUND,BM
+Menga pulni qaytarib olishda yordam kerak, get_refund,REFUND,BM
+Pulimni qaytarib olish uchun nima qilishni bilmayman,get_refund,REFUND,B
+Pulni qaytarib olishda yordam bera olasizmi?,get_refund,REFUND,BIMP
+Men hte axborot byulleteniga, axborot byulleteniga_obuna bo'lishga, axborot byulleteniga, BLZ ga obuna bo'la olmayapman.
+Men sizning kompaniyangizning axborot byulleteniga obuna bo'lishga harakat qilyapman, axborot byulleteni_obuna, axborot byulleteni, B
+Men sizning axborot byulleteningizga obunani bekor qilmoqchiman, menga yordam bera olasizmi?, axborot byulleteni_obuna, axborot byulleteni, BCIL
+Sizning axborot byulleteningizga obuna bo'lish uchun nima qilishni bilmayman, axborot byulleteni_obuna, axborot byulleteni, BEL
+Men kompaniya axborot byulleteniga obunani bekor qila olmayman, axborot byulleteni_obuna, axborot byulleteni, B
+Men korporativ axborot byulleteniga, axborot byulleteniga_obuna bo'lishga, axborot byulleteniga, BL ga obunani bekor qilishga harakat qilaman.
+Sizning axborot byulleteningizdan obunani qanday bekor qilishni bilmayman, axborot byulleteni_obuna, axborot byulleteni, BELZ
+Korporativ axborot byulleteningizga obuna bo'lishimga yordam bera olasizmi?, axborot byulleteni_obuna, axborot byulleteni, BIL
+korporativ axborot byulleteniga obuna bo'lishda menga yordam bering, axborot byulleteni_obuna, axborot byulleteni, BLZ
+Axborot byulleteningizga obunani bekor qilish haqida menga xabar bering, axborot byulleteni_obuna, axborot byulleteni, BLQ
+Kompaniyamning axborot byulleteniga obuna bo'lish holatini tekshirish, axborot byulleteni_obuna, axborot byulleteni, B
+kompaniya axborot byulleteniga obuna bo'lish haqida ma'lumot, axborot byulleteni_obuna, YANGILIKLAR BYULLETENI, B
+nedwsletter, newsletter_subscription, NEWSLETTER, BILQZ ga obunani bekor qilishimga yordam bera olasizmi?
+menga kompaniya axborot byulleteniga obuna bo'lish, axborot byulleteniga obuna bo'lish, axborot byulleteni, B haqida gapirib bering
+kompaniyangiz axborot byulleteniga obunani bekor qilishga yordam bering, axborot byulleteni_obuna, axborot byulleteni, B
+Menga kompaniya axborot byulleteniga, axborot byulleteniga_obuna bo'lishga, axborot byulleteniga, BL ga obuna bo'lishga yordam kerak.
+Kompaniya axborot byulleteniga obunani bekor qilsam bo'ladimi?, axborot byulleteni_obuna, axborot byulleteni, BIP
+Men axborot byulleteniga, axborot byulleteniga_obuna bo'lishga, axborot byulleteniga, BELZ ga qanday obuna bo'lishni bilmayman.
+Men sizning axborot byulleteningizga, axborot byulleteniga_obuna bo'lishga, axborot byulleteniga, BLQ ga obunani bekor qilishga harakat qilyapman.
+Kompaniya axborot byulleteniga obuna bo'lishni bekor qilishimga yordam bering, axborot byulleteni_obuna, axborot byulleteni, B
+Menga sizning axborot byulleteningizga obuna bo'lishni bekor qilishda yordam kerak, axborot byulleteni_obuna, axborot byulleteni, BL
+kompaniyangiz axborot byulleteniga obunani bekor qilish, axborot byulleteni_obuna, axborot byulleteni, B
+Men sizning axborot byulleteningizga obuna bo'lishim kerak, xabarnoma_obuna, axborotnoma, BCILPQZ
+to'lovlar bilan bog'liq muammolar,to'lov_muammosi,TO'LOV,BKM
+Menga to'lovlar, to'lov_muammosi, TO'LOV, BM bilan bog'liq muammolarni hal qilishda yordam kerak
+Menga to'lov muammolarini hal qilishda yordam kerak, to'lov_muammosi, TO'LOV, BM
+to'lovlar, to'lov_muammosi, TO'LOV, BM bilan bog'liq muammo haqida xabar berishimga yordam bering
+To'lov bilan bog'liq muammo haqida xabar berishimga yordam bera olasizmi?,to'lov_muammosi,TO'LOV,BIP
+To'lov muammosi haqida xabar berish mumkinmi?,to'lov_muammosi,TO'LOV,BI
+Menga to'lovlar, to'lov_muammosi, TO'LOV, BM bilan bog'liq muammolarni hal qilishda yordam kerak
+To'lov muammolari haqida xabar berishimga yordam bera olasizmi?,to'lov_muammosi,TO'LOV,BIMP
+To'lovlar bilan bog'liq muammo haqida qayerda xabar berishim mumkin?,to'lov_muammosi,TO'LOV,BIMP
+To'lov bilan bog'liq muammoni hal qilishda menga yordam bera olasizmi?,to'lov_muammosi,TO'LOV,BI
+to'lovlar bilan bog'liq muammo,to'lov_muammosi,TO'LOV,BKM
+to'lov, to'lov_muammosi, TO'LOV, BM bilan bog'liq muammolarni hal qilishda menga yordam bering
+to'lov muammosini hal qilishda yordam,to'lov_muammosi,TO'LOV,B
+To'lov muammolari, to'lov_muammosi, TO'LOV, BMP kabi jihatlar haqida qanday xabar berishni bilmayman.
+to'lov muammolarini hal qilishga yordam berish,to'lov_muammosi,TO'LOV,BM
+To'lov muammosini hal qilishda yordam kerak, to'lov_muammosi, TO'LOV, B
+To'lov muammosi haqida qanday xabar berishni bilmayman,payment_issue,TO'LOV,B
+To'lov bilan bog'liq muammolarni hal qilishda menga yordam bera olasizmi?,to'lov_muammosi,TO'LOV,BIM
+Men to'lov muammolari, to'lov_muammosi, TO'LOV, BM haqida xabar berishga harakat qilyapman
+To'lov muammolarini hal qilishda yordam so'rayman, to'lov_muammosi, TO'LOV, BM
+to?lov, to?lov_muammosi, TO?LOV, BM bilan bog?liq muammolar haqida xabar berishimga yordam bering
+Payments,payment_issue,TO'LOV,BM bilan bog'liq muammo haqida qanday xabar berishni bilmayman.
+to'lov muammosi haqida xabar berishimga yordam bering,to'lov_muammosi,TO'LOV,B
+To'lov muammosi haqida xabar berishim kerak,payment_issue,TO'LOV,B
+Men to'lov, to'lov_muammosi, TO'LOV, BM bilan bog'liq muammolar haqida xabar berishga harakat qilyapman
+To'lov bilan bog'liq muammolarni hal qilishda menga yordam bera olasizmi?,to'lov_muammosi,TO'LOV,BIM
+to'lovlar, to'lov_muammosi, TO'LOV, BM bilan bog'liq muammolarni hal qilishda menga yordam bering
+Qanday qilib xarid qilishni bilmayman, buyurtma_qilish, BUYURTMA, B
+Biror narsa sotib olish uchun nima qilishim kerak?,order_joylashtirish,BUYURTMA,BI
+Xarid qilishda yordam bering, buyurtma bering, BUYURTMA bering, B
+Buyumingizdan bir nechtasini sotib olishga yordam bering, buyurtma bering, BUYURTMA bering, BM
+menga bir nechta mahsulot sotib olishga yordam bering, buyurtma_bering, BUYURTMA, BM
+Bir nechta mahsulot sotib olish uchun nima qilishim kerakligini bilmayman, buyurtma berish, BUYURTMA berish, BEM
+Buyumingizning bir qismini qayerdan sotib olish mumkin?,order_joylashtirish,BUYURTMA,BIM
+ba'zi narsalarni sotib olishga yordam, buyurtma berish, BUYURTMA, BM
+Buyumingizdan bir nechtasini sotib olishga yordam bering, buyurtma_bering, BUYURTMA, BM
+Qayerda buyurtma berishim mumkin?,order_joylashtirish,BUYURTMA,BI
+Qanday qilib biror narsa sotib olishni bilmayman, buyurtma berish, BUYURTMA berish, BE
+Sizning bir nechta mahsulotingizni qanday sotib olishni bilmayman, buyurtma berish, BUYURTMA berish, BM
+Xarid qilishda menga yordam bera olasizmi?,order_joylashtirish,BUYURTMA,BI
+Qayerdan bir nechta mahsulot sotib olsam bo'ladi?,order_joylashtirish,BUYURTMA,BIM
+buyum sotib olish,buyurtma_berish,BUYURTMA,BK
+Sizning buyumingizdan bir nechtasini qanday sotib olishni bilmayman,order_joylashtirish,ORDER,BEM
+Buyurtma berishda yordam, buyurtma_berish, BUYURTMA, B
+bir nechta mahsulot sotib olish mumkinmi?,order_joylashtirish,BUYURTMA,BIMP
+Sizning buyumingizdan bir nechtasini sotib olish uchun nima qilishim kerakligini bilmayman,place_order,ORDER,BM
+Menga biror narsa sotib olishga yordam bera olasizmi?,order_joylashtirish,BUYURTMA,BI
+Qayerdan bir nechta mahsulot sotib olsam bo'ladi?,order_joylashtirish,BUYURTMA,BIMP
+menga ba'zi mahsulotlaringizni sotib olishga yordam bering, buyurtma_bering, BUYURTMA, BM
+Men sizning bir nechta mahsulotingizni qanday sotib olishni bilmayman,place_order,ORDER,BEM
+Menga sizning bir nechta buyumingizni sotib olishda yordam kerak, buyurtma berish, buyurtma berish, BM
+Men sizning buyumingizdan bir qismini sotib olishim kerak, buyurtma berish, BUYURTMA berish, BM
+Bir nechta mahsulot sotib olish uchun nima qilishni bilmayman, buyurtma berish, BUYURTMA berish, BEM
+Menga ba'zi narsalarni sotib olishga yordam bera olasizmi?,order_joylashtirish,BUYURTMA,BIMP
+Sizning buyumingizdan bir nechtasini qanday sotib olishni bilmayman,place_order,ORDER,BM
+Menga sizning bir nechta mahsulotingizni sotib olishda yordam kerak, buyurtma berish, buyurtma berish, BM
+menga buyum sotib olishga yordam bering, buyurtma_bering, BUYURTMA, B
+Unutilgan parol haqida ko'proq ma'lumot bera olasizmi?, recover_password,ACCOUNT,BI
+Unutilgan parollar haqida ma'lumotni qaerdan olsam bo'ladi?, recover_password,ACCOUNT,BIMP
+Men unutilgan parollar, recover_password,ACCOUNT,BM haqida bilmoqchiman
+Men pwd, recover_password, ACCOUNT, BLQ fayllarimni qayta o'rnatishga harakat qilaman
+Parolimni tiklash uchun nima qilishim kerak?,parolni_recover_password,ACCOUNT,BI
+Unutilgan parol bilan bog'liq muammo bor, recover_password,ACCOUNT,B
+Parolni tiklash, parolni tiklash, ACCOUNT, BL haqida ma'lumot bering
+Parolimni qanday tiklashni bilmayman, recover_password,ACCOUNT,BP
+Kalitni tiklash haqida gapirib bera olasizmi?, parolni tiklash, hisob, BIL
+Hisobimning pwd-sini eslay olmayman, uni qayta tiklamoqchiman, recover_password,ACCOUNT,BCELQZ
+Unutilgan parol haqida ma'lumotni qanday topsam bo'ladi?, recover_password,ACCOUNT,BIP
+pwd akkauntimni eslay olmayapman, uni tiklash uchun yordam kerak, recover_password,ACCOUNT,BCELQ
+Parolimni qanday tiklash mumkin?, parolni_qayta tiklash, HISOB, BI
+Parolimni tiklay olmayapman, recover_password,ACCOUNT,B
+Menga hisob kalitimni, recover_password,ACCOUNT,BL ni tiklashda yordam kerak
+Foydalanuvchi hisobim PIN kodini, recover_password,ACCOUNT,BLQ ni olishda yordam kerak
+PIN kodni tiklash, parolni tiklash, ACCOUNT, BILQ haqida ko'proq ma'lumot bera olasizmi?
+Men parolimni, recover_password,ACCOUNT,B ni tiklashga harakat qilaman
+Parolimni tiklash uchun nima qilishim kerak?,parolni_recover_password,ACCOUNT,BI
+Men unutilgan parol, recover_password,ACCOUNT,BE haqida ma'lumot qidiryapman
+ro'yxatdan o'tish xatosi, ro'yxatdan o'tish muammolari, ACCOUNT, BLQ haqida xabar berishda yordam kerak
+Ro'yxatdan o'tish muammolari, ro'yxatdan o'tish muammolari, ACCOUNT, BM haqida xabar berishimga yordam bering
+Ro'yxatdan o'tish bilan bog'liq muammolar, ro'yxatdan o'tish muammolari, ACCOUNT, BM haqida xabar berishda yordam so'rayman
+ro'yxatdan o'tish, ro'yxatdan o'tish muammolari, ACCOUNT, B bilan bog'liq muammo haqida xabar bering
+Ro'yxatdan o'tish xatosi, ro'yxatdan o'tish muammolari, ACCOUNT, BELQ haqida xabar bera olmayman
+Men ro'yxatdan o'tish bilan bog'liq muammolar, ro'yxatdan o'tish muammolari, ACCOUNT, BMP haqida xabar bermoqchiman.
+Ro'yxatdan o'tish muammosi haqida xabar berishimga yordam bera olasizmi?,ro'yxatdan o'tish muammolari,ACCOUNT,BI
+sxignup,registration_problems,ACCOUNT,BLMZ bilan bog'liq muammolar mavjud
+Ro'yxatdan o'tish muammosi haqida xabar bera olamanmi?,ro'yxatdan o'tish muammolari,HISOB,BIP
+Ro'yxatdan o'tish xatosi haqida qanday xabar beraman?,ro'yxatdan o'tish muammolari,ACCOUNT,BIL
+Ro'yxatdan o'tish bilan bog'liq muammolar haqida xabar berishimga yordam bera olasizmi?, ro'yxatdan o'tish muammolari, ACCOUNT, BIMP
+ro'yxatdan o'tish, ro'yxatdan o'tish muammolari, ACCOUNT, BLM bilan bog'liq muammolar haqida xabar berish
+Ro'yxatdan o'tish, ro'yxatdan o'tish muammolari, ACCOUNT, BM bilan bog'liq muammolarga duch keldim
+Ro'yxatdan o'tish bilan bog'liq muammolar haqida xabar bera olamanmi?,ro'yxatdan o'tish muammolari,ACCOUNT,BIMP
+ro'yxatdan o'tish muammolari, ro'yxatdan o'tish muammolari, ACCOUNT, BM haqida xabar berishda yordam
+Men ro'yxatdan o'tish bilan bog'liq muammolar, ro'yxatdan o'tish muammolari, ACCOUNT, BMW haqida xabar berishim kerak
+Ro'yxatdan o'tish xatosi, ro'yxatdan o'tish muammolari, ACCOUNT, BILPQ haqida menga xabar berishga yordam bera olasizmi?
+Ro'yxatdan o'tish muammosi haqida xabar berish uchun nima qilishim kerak?,ro'yxatdan o'tish muammolari,HISOB,BI
+Ro'yxatdan o'tish bilan bog'liq muammolar, ro'yxatdan o'tish muammolari, ACCOUNT, BILMQZ haqida xabar berish uchun nima qilishim kerak?
+Ro'yxatdan o'tish muammosi, ro'yxatdan o'tish muammolari, ACCOUNT, BLQZ haqida xabar berishda yordam kerak
+Ro'yxatdan o'tish muammolari, ro'yxatdan o'tish muammolari, ACCOUNT, BM haqida qanday xabar berishni bilmayman
+Ro'yxatdan o'tish, ro'yxatdan o'tish muammolari, ACCOUNT, BL bo'yicha yordamga muhtojman.
+Ro'yxatdan o'tishdagi xatolar, ro'yxatdan o'tish muammolari, ACCOUNT, BLMQ haqida xabar berishda yordamga muhtojman
+Ro'yxatdan o'tish bilan bog'liq muammolar, ro'yxatdan o'tish muammolari, ACCOUNT, BLM haqida xabar berishda yordamga muhtojman.
+Ro'yxatdan o'tish muammolari, ro'yxatdan o'tish muammolari, ACCOUNT, BEMP haqida qanday xabar berishni bilmayman
+Ro'yxatdan o'tish muammolari, ro'yxatdan o'tish muammolari, ACCOUNT, BM haqida xabar bera olmayapman
+Ro'yxatdan o'ta olmayapman, ro'yxatdan o'tish bilan bog'liq muammolar, ro'yxatdan o'tish muammolari, ACCOUNT, BCELMQ haqida xabar berishga yordam bering
+Men sizning kompaniyangiz uchun sharh qoldirishda yordam so'rayman, sharh, fikr-mulohaza, B
+Xizmatlaringiz haqida qayerda sharh qoldira olaman?,sharh,FIKR-MULOHAZA,BI
+Fikr-mulohaza yuborishimga yordam bera olasizmi?,sharh,FIKR-MULOHAZA,BIP
+xizmatlaringiz bo'yicha ba'zi fikr-mulohazalarni yuborishda yordam bering, sharhlang, FIKR-MULOQA, B
+sharh qoldirishga yordam bering, sharh, fikr-mulohaza, B
+Xizmatlaringiz, sharhlaringiz, FIKR-MULOQAlaringiz, B bo'yicha fikr-mulohazalaringizni yuborishimga yordam bering
+Xizmatlaringiz bo'yicha fikr-mulohazalaringizni yubora olamanmi?,sharh,FIKR-MULOHAZA,BI
+Men sizning kompaniyangiz uchun sharh qoldirishda yordam so'rayman, sharh, FIKR-MULOQ, B
+Xizmat uchun sharh qoldirishim kerak, sharh, FIKR-MULOHAZA, B
+Xizmatlaringiz uchun sharh qoldirish mumkinmi?,sharh,FIKR-MULOHAZA,BIP
+Fikr-mulohaza, sharh, FIKR-MULOQA yuborish uchun nima qilishni bilmayman, B
+xizmatlaringiz bo'yicha ba'zi fikr-mulohazalarni yuborishda yordam, sharh, FIKR-MULOQ, B
+Menga sizning kompaniyangiz uchun sharh qoldirishda yordam kerak, sharh, FIKR-MULOQ, B
+Sharh yuborish uchun elektron pochtangiz bormi?,sharh,FIKR-MULOHAZA,BI
+Kompaniyangiz uchun qanday qilib fikr-mulohazalarimni yuboraman?,sharh,FIKR-MULOHAZA,BI
+Men sizning kompaniyangiz uchun fikr-mulohazalaringizni yuborish, sharh, FEEDBEKT, B uchun qo'ng'iroq qilyapman
+Kompaniyangiz uchun qayerda fikr-mulohazalarimni bildirishim mumkin?,sharh,FIKR-MULOHAZA,BI
+Kompaniyangiz uchun ba'zi fikr-mulohazalarni yuborish mumkinmi?,sharh,FIKR-MULOHAZA,BI
+kompaniyangiz uchun sharh qoldirishimga yordam bering, sharh, FIKR-MULOQ, B
+Xizmat uchun fikr-mulohaza yuborish uchun nima qilishim kerak?,sharh,FIKR-MULOHAZA,BI
+Qanday qilib fikr-mulohazalarimni yuborishim mumkin?,sharh,FIKR-MULOHAZA,BI
+Men ba'zi fikr-mulohazalar, sharhlar, FIKR-MULOQA yuborishga harakat qilyapman, B
+Xizmat uchun qanday qilib sharh qoldiraman?,sharh,FIKR-MULOHAZA,BI
+Xizmatlaringiz haqida sharh qoldirishimga yordam bera olasizmi?,sharh,FIKR-MULOHAZA,BI
+Kompaniyangiz haqida sharh qoldirishimga yordam bera olasizmi?,sharh,FIKR-MULOHAZA,BIP
+Kompaniyangiz uchun fikr-mulohazalaringizni yuborishda menga yordam bera olasizmi?,sharh,FEEDBOK,BIP
+Men ba'zi fikr-mulohazalar, sharhlar, FIKR-MULOQA yuborishim kerak, B
+Xizmat haqida sharh qoldirishimga yordam bera olasizmi?,sharh,FIKR-MULOHAZA,BI
+Qanday qilib sharh qoldira olaman?,sharh,FIKR-MULOHAZA,BI
+Xizmatlaringiz, sharhlaringiz, fikr-mulohazalaringiz, B haqida sharh qoldirishda yordamga muhtojman.
+Men sizning kompaniyangiz uchun ba'zi fikr-mulohazalarni yuborishim kerak, sharh, FIKR-MUHOFAZA, B
+Fikr-mulohaza, sharh, FIKR-MULOQA yuborish uchun nima qilishim kerakligini bilmayman, B
+Yangi yetkazib berish manzilini qanday o'rnatishni bilmayman up,set_up_shipping_address,SHIPPING_ADDRESS,BP
+Nima uchun men boshqa yetkazib berish manzilini valid up,set_up_shipping_address,SHIPPING_ADDRESS,BE ni o'rnata olmayapman?
+Boshqa yetkazib berish manzilini o'rnatishda yordam bera olasizmi?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Nima uchun men yangi yetkazib berish manzilini valid up,set_up_shipping_address,SHIPPING_ADDRESS,B ga o'rnata olmayapman?
+Boshqa yetkazib berish manzilini o'rnatsam bo'ladimi?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Menga boshqa yetkazib berish manzilini o'rnatishda yordam kerak,set_up_shipping_address,SHIPPING_ADDRESS,B
+Boshqa yetkazib berish manzilini o'rnatishga yordam bering up,set_up_shipping_address,SHIPPING_ADDRESS,B
+Boshqa yetkazib berish manzilini qayerga o'rnatish kerak?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Boshqa yetkazib berish manzilini o'rnatishda menga yordam bera olasizmi?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Men yangi yetkazib berish manzilini o'rnatishim kerak,set_up_shipping_address,SHIPPING_ADDRESS,B
+Yangi yetkazib berish manzilini o'rnatish mumkinmi?,set_up_shipping_address,SHIPPING_ADDRESS,BIP
+Mening yangi yetkazib berish manzilim haqiqiy emas,set_up_shipping_address,SHIPPING_ADDRESS,B
+boshqa yetkazib berish manzilini o'rnating,set_up_shipping_address,SHIPPING_ADDRESS,B
+boshqa yetkazib berish manzilini o'rnating up,set_up_shipping_address,SHIPPING_ADDRESS,B
+Yangi yetkazib berish manzilini o'rnatsam bo'ladimi?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Boshqa yetkazib berish manzilini o'rnatishda yordam bera olasizmi?,set_up_shipping_address,SHIPPING_ADDRESS,BIP
+Yangi yetkazib berish manzilini qayerga o'rnataman?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+boshqa yetkazib berish manzilini o'rnatish, jo'natish_manzilini_set_up,SHIPPING_ADDRESS,B
+Men yangi yetkazib berish manzilini up,set_up_shipping_address,SHIPPING_ADDRESS,B ga o'rnatishim kerak
+Menga boshqa yetkazib berish manzilini, set_up_shipping_address,SHIPPING_ADDRESS,B ni o'rnatishda yordam kerak
+Menga boshqa yetkazib berish manzilini o'rnatishda yordam kerak, set_up_shipping_address,SHIPPING_ADDRESS,B
+yangi yetkazib berish manzilini o'rnatishda yordam, set_up_shipping_address,SHIPPING_ADDRESS,B
+Boshqa yetkazib berish manzilini qanday sozlashni bilmayman, set_up_shipping_address,SHIPPING_ADDRESS,BP
+Boshqa yetkazib berish manzilini qanday o'rnataman?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Boshqa yetkazib berish manzilini qanday o'rnatish mumkin?, jo'natish_manzilini_sozlash,SHIPPING_ADDRESS,BI
+Men boshqa yetkazib berish manzilini o'rnatishim kerak, set_up_shipping_address,SHIPPING_ADDRESS,B
+menga boshqa yetkazib berish manzilini o'rnatishga yordam bering up,set_up_shipping_address,SHIPPING_ADDRESS,B
+boshqa yetkazib berish manzilini o'rnatishda yordam bering, set_up_shipping_address,SHIPPING_ADDRESS,B
+Boshqa yetkazib berish manzilini qanday sozlashni bilmayman, set_up_shipping_address,SHIPPING_ADDRESS,B
+Qanday qilib boshqa yetkazib berish manzilini o'rnatishim mumkin?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Boshqa yetkazib berish manzilini qanday sozlashni bilmayman, set_up_shipping_address,SHIPPING_ADDRESS,BE
+Boshqa yetkazib berish manzilini qanday o'rnatishim mumkin?,set_up_shipping_address,SHIPPING_ADDRESS,BI
+Boshqa hisobga o'tishda yordam kerak, switch_account,ACCOUNT,B
+Foydalanuvchi,switch_account,ACCOUNT,B ni almashtirish uchun nima qilishim kerakligini bilmayman
+Foydalanuvchi,switch_account,ACCOUNT,BE ni almashtirish uchun nima qilishim kerakligini bilmayman
+Men yangi profilga qanday o'tishni bilmayman, switch_account,ACCOUNT,BELQ
+Men boshqa hisobga o'tishim kerak, switch_account,ACCOUNT,B
+Men foydalanuvchi, switch_account,ACCOUNT,B ni o'zgartirishga harakat qilyapman
+Boshqa hisobdan foydalanishda yordam kerak, switch_account,ACCOUNT,B
+Foydalanuvchi, switch_account,ACCOUNT,B ni almashtirishim kerak
+Menga bu foydalanuvchi kerak emas, yangi foydalanuvchimga qanday o'tishim mumkin?,switch_account,ACCOUNT,BCEILZ
+Yangi profilga o'tish uchun nima qilishni bilmayman,switch_account,ACCOUNT,BEL
+Menga yangi foydalanuvchi hisobiga o'tishda yordam kerak, switch_account,ACCOUNT,BL
+switch_account,ACCOUNT,BL yangi foydalanuvchi hisobimga o'tishda yordam
+Boshqa hisobdan foydalanishimga yordam bera olasizmi?,switch_account,ACCOUNT,BI
+Boshqa foydalanuvchi profiliga o'ta olmayapman, switch_account,ACCOUNT,BLQZ
+boshqa profilga o'tishda yordam kerak, switch_account,ACCOUNT,BLQ
+Men yangi foydalanuvchi hisobimga o'tishim kerak, switch_account,ACCOUNT,BL
+Foydalanuvchini qayerda almashtirishim mumkin?,switch_account,ACCOUNT,BI
+yangi uxer hisobiga o'tishda yordam, switch_account,ACCOUNT,BLZ
+Menga boshqa foydalanuvchi hisobiga o'tishda yordam kerak, switch_account,ACCOUNT,BLQ
+Men yangi foydalanuvchi hisobiga o'ta olmayapman, switch_account,ACCOUNT,BLW
+Boshqa hisobga o'tish uchun nima qilishni bilmayman,switch_account,ACCOUNT,B
+Men endi bu hisobdan foydalanmayman, yangi hisobimga o'tishga harakat qilaman, switch_account,ACCOUNT,BCEL
+boshqa hisobdan foydalanish,switch_account,ACCOUNT,BK
+yangi foydalanuvchi hisobidan foydalanishda yordam kerak, switch_account,ACCOUNT,BLQ
+Boshqa hisobga o'tish uchun nima qilishni bilmayman,switch_account,ACCOUNT,BE
+Boshqa hisobga o'tishda yordam bering, switch_account,ACCOUNT,B
+Foydalanuvchini qanday almashtirish mumkin?, switch_account,ACCOUNT,BI
+yangi profilga o'tishimga yordam bering, switch_account,ACCOUNT,BL
+Yangi foydalanuvchi profiliga o'tish mumkinmi?,switch_account,ACCOUNT,BIL
+Qayerda boshqa hisobga o'tishim mumkin?,switch_account,ACCOUNT,BI
+Men ushbu profil yordamini boshqa profilimga, switch_account,ACCOUNT,BCLQZ ga o'zgartirishda ishlatmayman
+boshqa foydalanuvchi profilidan foydalanishda yordam, switch_account,ACCOUNT,BL
+boshqa profildan foydalanishda yordam kerak, switch_account,ACCOUNT,BLQ
+Boshqa hisobga qanday o'tishni bilmayman,switch_account,ACCOUNT,BE
+Qayerda boshqa hisobga o'tishim mumkin?,switch_account,ACCOUNT,BI
+Men boshqa foydalanuvchi profilidan, switch_account,ACCOUNT,BLQZ dan foydalanishim kerak
+Buyurtmamni kuzatib borish mumkinmi?,track_order,ORDER,BI
+Buyurtmamning holatini tekshirishda yordam, track_order, BURCHIM, B
+Men buyurtmani kuzatishim kerak,track_order,ORDER,B
+Oxirgi buyurtmani qanday kuzatib boraman?,track_order,ORDER,BI
+Men buyurtmani kuzatishga harakat qilaman,track_order,ORDER,B
+Buyurtmani kuzatishda yordam, buyurtma_trek, BUYURTMA, B
+Buyurtmani qanday kuzatishni bilmayman,track_order,ORDER,BE
+Buyurtmamning holatini qanday tekshirishim mumkin?,track_order,ORDER,BI
+Men oxirgi buyurtmamni kuzatishim kerak, track_order, ORDER, B
+Men oxirgi buyurtmani kuzatishim kerak, track_order, ORDER, B
+Oxirgi buyurtmamni kuzatib borish mumkinmi?,track_order,BURCH,BIP
+Buyurtmamning holatini tekshirish, track_order, BURCHANG, B
+Buyurtmamni kuzatib borishim kerak,track_order,ORDER,B
+Men buyurtmani,track_order,ORDER,B ni kuzatmoqchiman
+Buyurtmaning taxminiy taxminiy vaqti, buyurtma_trek, BUYURTMA, B
+Buyurtmani kuzatish uchun nima qilishim kerak?,track_order,BUYURTMA,BI
+Buyurtmam qachon yetib keladi,track_order,ORDER,B
+Buyurtmamning holatini tekshirishda menga yordam bera olasizmi?,track_order,ORDER,BIP
+Oxirgi buyurtmani kuzatishda menga yordam bera olasizmi?,track_order,ORDER,BI
+Men buyurtmani kuzatib bormoqchiman,track_order,ORDER,BP
+Buyurtmamning holatini tekshirishda yordam kerak, track_order, ORDER, B
+Oxirgi buyurtmamni qanday kuzatishni bilmayman,track_order,ORDER,B
+Buyurtmamning taxminiy yetkazib berish vaqtini, track_order, ORDER, B ni tekshirishda yordam kerak
+Buyurtmamning holatini tekshira olmayapman, track_order, ORDER, BE
+Buyurtmamning holatini tekshirsam bo'ladimi?,track_order,ORDER,BIP
+Oxirgi buyurtmamni kuzatish uchun nima qilishni bilmayman,track_order,ORDER,B
+Oxirgi buyurtmani qayerdan kuzatishim mumkin?,order_trek,BUYURTMA,BIP
+Buyurtmamning yetib kelish vaqti, track_order, ORDER, B ni tekshirishim kerak
+Men oxirgi buyurtmani kuzatishda yordam so'rayman, track_order, ORDER, B
+Oxirgi buyurtmani kuzatib borsam bo'ladimi?,track_order,BURCHA,BIP
+buyurtma,track_order,ORDER,B ning taxminiy yetkazib berish muddati tekshirilmoqda
+Qaytarish holatini tekshirishda yordam, track_refund,REFUND,B
+Qaytarilgan pulim holatini tekshirsam bo'ladimi?,track_refund,REFUND,BIP
+Qaytarish holatini tekshirish uchun nima qilishim kerak?,track_refund,QAYTARISH,BI
+Qaytariladigan pulim bo'yicha biron bir yangilik bor-yo'qligini tekshira olmayapman, track_refund,REFUND,B
+Qaytarilgan pulim holatini tekshirishda menga yordam bering,track_refund,REFUND,B
+Qaytarish holatini ko'rsata olasizmi?,track_refund,REFUND,BIP
+Qaytarish holatini qanday tekshirishni bilmayman,track_refund,REFUND,B
+Qaytariladigan pullarim bo'yicha biron bir yangilanish bor-yo'qligini tekshirishda yordam, track_refund,REFUND,BM
+Qaytarilgan pulning holatini tekshirish mumkinmi?,track_refund,REFUND,BIP
+Qaytarilgan pulim holatini tekshirishga yordam bering,track_refund,QAYTARILGAN Q ...
+Qaytariladigan pulim bo'yicha biron bir yangilik bor-yo'qligini tekshirishda yordam so'rayman, track_refund,REFUND,B
+Qaytarilgan pulim holatini qanday tekshirishim mumkin?,track_refund,QAYTARILGAN Q ...
+Qaytarilgan pulim holatini tekshirish uchun menga yordam kerak, track_refund,REFUND,B
+Qaytarilgan pulim holatini qanday tekshirishim mumkin?,track_refund,REFUND,BI
+Qaytarilgan pulim holatini tekshirishda yordam so'rayman, track_refund,REFUND,B
+Qaytarilgan pulim bilan bog'liq biron bir muammo borligini tekshirishga yordam bering, track_refund,REFUND,B
+Qaytarish holatini qanday tekshirishim mumkin?,track_refund,QAYTARISH,BI
+Men pulni qaytarish holatini tekshirmoqchiman, track_refund,REFUND,BP
+Qaytarilgan pul holatini tekshirishga harakat qilaman, track_refund,REFUND,B
+Qaytarilgan pulni kuzatish uchun nima qilishni bilmayman,track_refund,REFUND,BE
+Qaytarilgan pulim, track_refund,REFUND,BM bo'yicha biron bir yangilanish bor-yo'qligini tekshirishda yordamga muhtojman
+Qaytarilgan pulim holatini tekshirishda yordam so'rayman, track_refund,REFUND,B
+Qaytarilgan pulim holatini qanday tekshirishni bilmayman, track_refund,REFUND,BEP
+Qaytarilgan pulim holatini tekshirishga harakat qilyapman,track_refund,REFUND,B
+Qaytarish holatini tekshirishda yordam, track_refund, QAYTARISH, B
+Qaytarilgan pulni qaytarish holatim haqida ma'lumot bera olasizmi?,track_refund,REFUND,BIP
+Qaytarilgan pulni kuzatishda yordam,qaytarilgan pulni kuzatib borish,QAYTARILGAN pulni qaytarish,B
+Men qaytarilgan pulni kuzatishga harakat qilyapman,track_refund,REFUND,B
