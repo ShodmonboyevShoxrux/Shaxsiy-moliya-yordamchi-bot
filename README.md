@@ -1,45 +1,58 @@
-# 🤖 AI-Powered Personal Assistant Telegram Bot (My First AI Project!)
+# Personal Assistant Telegram Bot with NLP
 
-Welcome to my very first Artificial Intelligence project! This is an intelligent Telegram assistant bot that leverages **Machine Learning (ML)** and **Natural Language Processing (NLP)** to automatically understand user text messages and organize them into structured data without using rigid buttons.
+This is my first AI project. It is a Telegram bot that uses Machine Learning and Natural Language Processing (NLP) to understand user text messages and save them as tasks or expenses.
 
-> 🔴 **Note on Availability:** This bot is developed and tested locally, so it does **not** run 24/7 as it is currently not deployed on a continuous cloud server. However, the entire codebase is fully functional and ready for deployment.
+Note: This bot runs locally and is not hosted on a 24/7 server.
 
----
+## Features
 
-## 🚀 Key Features
+* Text Classification: Automatically detects if the message is an expense or a daily task.
+* Expense Tracker: Extracts the amount and category from messages like "taksi 15000 so'm" and saves it to MySQL.
+* Task Manager: Detects daily plans and adds them to a task list.
+* Reports: Shows daily total expenses and task lists inside Telegram.
 
-* **Intent Classification (NLP/ML):** Automatically classifies free-form user text into categories: `expense` (Xarajat) or `task` (Kunlik Reja).
-* **Automated Financial Tracking:** Parses cash amounts and filters keywords from strings (e.g., *"taksi 15000 ketdi"*) to log expenses into a MySQL database.
-* **Smart Task Manager:** Detects daily plans and responsibilities to populate a personal task checklist.
-* **On-Demand Reports:** Generates real-time daily financial summaries and structured task checklists through Telegram interactive markup menus.
+## How it Works
 
----
+1. The data was processed using TfidfVectorizer.
+2. A MultinomialNB (Naive Bayes) classifier model was trained to identify tasks and expenses.
+3. The trained model was saved using joblib as a .pkl file.
+4. The Telegram bot loads the .pkl file to predict the category of new incoming messages.
 
-## 🛠️ Architecture & Core Concepts
+## Tech Stack
 
-The model was custom-trained using an NLP pipeline to process Uzbek text and integrated with a standard relational database system to persist information:
+* Python 3.11
+* Scikit-Learn, Pandas, NumPy, Joblib
+* Aiogram 3.x
+* MySQL (PyMySQL)
+* Environs
 
-1. **Data Preprocessing & Vectorization:** Text inputs are cleaned and converted into numerical vectors using `TfidfVectorizer` (with 1-2 n-gram ranges) to capture local word order and contexts.
-2. **Classification Model:** A **Naive Bayes (MultinomialNB)** classifier was trained to predict the probability of whether an incoming text represents a financial transaction or a checklist chore.
-3. **Model Persistence:** The finalized pipeline was frozen and exported using `joblib` into an atomic serialization format (`.pkl`), allowing the Telegram bot engine to load and trigger predictions instantly.
+## Project Structure
 
----
+* bot.py - Main script for Telegram bot and handlers
+* db.py - Database connection and SQL queries
+* nlp_model.pkl - Trained machine learning model
+* .env - Environment variables for token and database credentials
 
-## 🧰 Tech Stack
+## Setup and Installation
 
-* **Language:** Python 3.11
-* **AI / Machine Learning:** Scikit-Learn, Pandas, NumPy, Joblib
-* **Bot Framework:** Aiogram 3.x (Asyncio-based Telegram Bot API framework)
-* **Database Management:** MySQL (via PyMySQL connector)
-* **Environment Configuration:** Environs (Secure environment variables tracking)
+1. Clone the repository:
+   git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
+   cd YOUR_REPOSITORY_NAME
 
----
+2. Create a virtual environment and activate it:
+   python -m venv venv
+   venv\Scripts\activate
 
-## 📂 Project Structure
+3. Install requirements:
+   pip install aiogram environs pymysql scikit-learn pandas numpy joblib
 
-```text
-├── bot.py          # Main application loop, routing, and intent engine handlers
-├── db.py           # Database architecture class, connection pools, and raw SQL queries
-├── nlp_model.pkl   # Serialized weights and structures of the trained ML model
-├── .env            # Private local credentials (API tokens, DB credentials)
-└── README.md       # Project documentation
+4. Create a .env file and add your credentials:
+   TOKEN=your_bot_token
+   DB_NAME=your_db_name
+   DB_USER=your_db_user
+   DB_PASSWORD=your_db_password
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+
+5. Run the bot:
+   python bot.py
